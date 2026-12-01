@@ -1,0 +1,12 @@
+{
+	"$schema": "https://json-schema.org/draft/2020-12/schema",
+	"$id": "sibling-id-not-filename.json",
+	"$defs": {
+		"requiresA": {
+			"type": "object",
+			"required": [
+				"A"
+			]
+		}
+	}
+}

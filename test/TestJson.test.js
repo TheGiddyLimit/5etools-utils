@@ -31,3 +31,20 @@ test(
 		expect(errorsFull.length).toBe(0);
 	},
 );
+
+test(
+	`Test JSON schema tester ("../" ref in subdir)`,
+	async () => {
+		const jsonTester = new JsonTester({
+			dirSchema: "test/data/test-test-json/schema",
+			fnGetSchemaId: () => "nested/nested.json",
+		});
+		await jsonTester.pInit();
+
+		const fileErrorsValid = jsonTester.getFileErrors({filePath: "test/data/test-test-json/data/a.json"});
+		const fileErrorsInvalid = jsonTester.getFileErrors({filePath: "test/data/test-test-json/data/c.json"});
+
+		expect(fileErrorsValid.errors).toHaveLength(0);
+		expect(fileErrorsInvalid.errors).toHaveLength(1);
+	},
+);
