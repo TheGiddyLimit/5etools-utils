@@ -287,6 +287,9 @@ class SchemaCompiler {
 							isFast,
 							dirSource: path.posix.dirname(filePath),
 						});
+
+						if (!compiled.$id.trim()) throw new Error(`Schema template "${filePath}" did not include valid "$id"!`);
+
 						fs.writeFileSync(filePathOut, JSON.stringify(compiled, null, "\t"), "utf-8");
 					}
 				}
