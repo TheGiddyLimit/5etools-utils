@@ -1,6 +1,6 @@
 import fs from "fs";
 import path from "path";
-import simpleGit from "simple-git";
+import {simpleGit} from "simple-git";
 
 // Use git as our source of truth, as Windows file perms aren't real
 async function isExecutable (fpath) {
