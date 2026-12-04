@@ -3399,6 +3399,9 @@
 								},
 								"xpLair": {
 									"type": "integer"
+								},
+								"xpMythic": {
+									"type": "integer"
 								}
 							},
 							"additionalProperties": false,
@@ -4817,6 +4820,9 @@
 											"type": "integer"
 										},
 										"xpLair": {
+											"type": "integer"
+										},
+										"xpMythic": {
 											"type": "integer"
 										}
 									},
@@ -6242,6 +6248,9 @@
 											"type": "integer"
 										},
 										"xpLair": {
+											"type": "integer"
+										},
+										"xpMythic": {
 											"type": "integer"
 										}
 									},

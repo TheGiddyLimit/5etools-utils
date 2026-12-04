@@ -1,6 +1,6 @@
 {
 	"$schema": "https://json-schema.org/draft/2020-12/schema",
-	"version": "1.21.68",
+	"version": "1.21.69",
 	"title": "Bestiary Schema",
 	"$id": "bestiary.json",
 	"type": "object",
@@ -575,6 +575,9 @@
 									"type": "integer"
 								},
 								"xpLair": {
+									"type": "integer"
+								},
+								"xpMythic": {
 									"type": "integer"
 								}
 							},
