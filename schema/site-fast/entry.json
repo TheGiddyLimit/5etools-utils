@@ -3,7 +3,7 @@
 	"$id": "entry.json",
 	"title": "Entry",
 	"description": "A recursively renderable object.",
-	"version": "1.12.2",
+	"version": "1.12.3",
 	"$defs": {
 		"_arrayOfSpell": {
 			"type": "array",
@@ -3853,7 +3853,10 @@
 							"const": true
 						},
 						"tag": {
-							"const": "subclass"
+							"enum": [
+								"subclass",
+								"subclassFluff"
+							]
 						},
 						"shortName": {
 							"type": "string"

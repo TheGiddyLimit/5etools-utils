@@ -4,7 +4,7 @@
 
 	"title": "Entry",
 	"description": "A recursively renderable object.",
-	"version": "1.12.2",
+	"version": "1.12.3",
 
 	"$defs" : {
 		"_arrayOfSpell": {
@@ -2233,7 +2233,7 @@
 						{"$ref" : "#/$defs/_entryStatblockBase"},
 						{
 							"properties": {
-								"tag": {"const": "subclass"},
+								"tag": {"enum": ["subclass", "subclassFluff"]},
 								"name": {"type": "string"},
 								"shortName": {"type": "string"},
 								"className": {"type": "string"},
