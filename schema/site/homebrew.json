@@ -1,7 +1,7 @@
 {
 	"$schema": "https://json-schema.org/draft/2020-12/schema",
 	"$id": "homebrew.json",
-	"version": "1.15.1",
+	"version": "1.15.2",
 	"type": "object",
 	"description": "Homebrew for 5etools. Should include arrays titled similarly to the main site data, e.g. `spell` or `class`",
 	"$defs": {
@@ -310,6 +310,11 @@
 					"description": "If this homebrew file should be ignored/hidden by any indexer.",
 					"const": true,
 					"markdownDescription": "If this homebrew file should be ignored/hidden by any indexer."
+				},
+				"ai": {
+					"description": "If this homebrew file contains AI-generated content.",
+					"const": true,
+					"markdownDescription": "If this homebrew file contains AI-generated content."
 				},
 				"status": {
 					"description": "An overall status for the homebrew.\n- \"ready\" indicates that this brew is ready for use, and is in an internally consistent state.\n- \"wip\" indicates that this brew is e.g. incomplete, or partially migrated between versions of the source document(s).\n- \"invalid\" indicates that using this brew is inadvisable, because while it is schema-passing, it breaks clients which attempt to use it.\n- \"deprecated\" indicates this brew is ready for use, but that using it is inadvisable, because e.g. it has been superseded by another brew.",
