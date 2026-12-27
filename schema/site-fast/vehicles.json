@@ -3928,6 +3928,16 @@
 					"const": true,
 					"markdownDescription": "If this creature should be scalable by summoning/owning player level."
 				},
+				"seeAlsoItem": {
+					"type": "array",
+					"items": {
+						"type": "string",
+						"description": "UIDs of \"item\"s to be linked in a \"See Also\" footnote.\n\nE.g. \"axe beak|mm\".",
+						"markdownDescription": "UIDs of &quot;item&quot;s to be linked in a &quot;See Also&quot; footnote.\n\nEx.: &quot;axe beak|mm&quot;."
+					},
+					"minItems": 1,
+					"uniqueItems": true
+				},
 				"_isCopy": {
 					"description": "An internal flag indicating this creature is a copy of another, and is a temporary/placeholder entry which will be factored out using the \"_copy\" format at a later date.",
 					"type": "boolean",
@@ -5346,6 +5356,16 @@
 							"description": "If this creature should be scalable by summoning/owning player level.",
 							"const": true,
 							"markdownDescription": "If this creature should be scalable by summoning/owning player level."
+						},
+						"seeAlsoItem": {
+							"type": "array",
+							"items": {
+								"type": "string",
+								"description": "UIDs of \"item\"s to be linked in a \"See Also\" footnote.\n\nE.g. \"axe beak|mm\".",
+								"markdownDescription": "UIDs of &quot;item&quot;s to be linked in a &quot;See Also&quot; footnote.\n\nEx.: &quot;axe beak|mm&quot;."
+							},
+							"minItems": 1,
+							"uniqueItems": true
 						},
 						"_isCopy": {
 							"description": "An internal flag indicating this creature is a copy of another, and is a temporary/placeholder entry which will be factored out using the \"_copy\" format at a later date.",
@@ -6771,6 +6791,16 @@
 							"description": "If this creature should be scalable by summoning/owning player level.",
 							"const": true,
 							"markdownDescription": "If this creature should be scalable by summoning/owning player level."
+						},
+						"seeAlsoItem": {
+							"type": "array",
+							"items": {
+								"type": "string",
+								"description": "UIDs of \"item\"s to be linked in a \"See Also\" footnote.\n\nE.g. \"axe beak|mm\".",
+								"markdownDescription": "UIDs of &quot;item&quot;s to be linked in a &quot;See Also&quot; footnote.\n\nEx.: &quot;axe beak|mm&quot;."
+							},
+							"minItems": 1,
+							"uniqueItems": true
 						},
 						"_isCopy": {
 							"description": "An internal flag indicating this creature is a copy of another, and is a temporary/placeholder entry which will be factored out using the \"_copy\" format at a later date.",
